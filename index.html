@@ -1,517 +1,346 @@
 <!DOCTYPE html>
-<html lang="bn">
+<html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Privacy Policy - Overtime Tracker BD</title>
-<style>
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  body {
-    font-family: 'Segoe UI', 'Noto Sans Bengali', Tahoma, sans-serif;
-    background: #f4f6f9;
-    color: #222;
-    line-height: 1.7;
-    padding: 0 0 60px;
-  }
-  .topbar {
-    position: sticky;
-    top: 0;
-    background: #0d6e6e;
-    color: #fff;
-    padding: 12px 16px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 10px;
-    z-index: 100;
-    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
-  }
-  .topbar h1 {
-    font-size: 18px;
-    font-weight: 600;
-  }
-  .lang-switch {
-    display: flex;
-    gap: 8px;
-  }
-  .lang-switch button {
-    background: rgba(255,255,255,0.15);
-    color: #fff;
-    border: 1px solid rgba(255,255,255,0.4);
-    padding: 6px 16px;
-    border-radius: 20px;
-    cursor: pointer;
-    font-size: 14px;
-    font-weight: 600;
-    transition: all 0.2s;
-  }
-  .lang-switch button.active {
-    background: #fff;
-    color: #0d6e6e;
-  }
-  .lang-switch button:hover {
-    background: #fff;
-    color: #0d6e6e;
-  }
-  .container {
-    max-width: 820px;
-    margin: 24px auto;
-    background: #fff;
-    padding: 28px 22px 40px;
-    border-radius: 12px;
-    box-shadow: 0 4px 18px rgba(0,0,0,0.06);
-  }
-  h2 {
-    color: #0d6e6e;
-    font-size: 20px;
-    margin-top: 28px;
-    margin-bottom: 10px;
-    padding-bottom: 6px;
-    border-bottom: 2px solid #e2edee;
-  }
-  h2:first-of-type { margin-top: 0; }
-  h3 {
-    color: #116b6b;
-    font-size: 16px;
-    margin-top: 16px;
-    margin-bottom: 6px;
-  }
-  p { margin-bottom: 10px; }
-  ul { margin: 8px 0 12px 22px; }
-  li { margin-bottom: 4px; }
-  .note {
-    background: #fff8e1;
-    border-left: 4px solid #f0b400;
-    padding: 10px 14px;
-    border-radius: 6px;
-    margin: 12px 0;
-    font-size: 14.5px;
-  }
-  .info-box {
-    background: #e8f5f5;
-    border-left: 4px solid #0d6e6e;
-    padding: 12px 14px;
-    border-radius: 6px;
-    margin: 14px 0;
-    font-size: 14.5px;
-  }
-  table {
-    width: 100%;
-    border-collapse: collapse;
-    margin: 12px 0;
-    font-size: 14px;
-  }
-  th, td {
-    border: 1px solid #d7e3e4;
-    padding: 10px;
-    text-align: left;
-    vertical-align: top;
-  }
-  th {
-    background: #0d6e6e;
-    color: #fff;
-  }
-  tr:nth-child(even) td { background: #f4f9f9; }
-  a.action-link {
-    display: inline-block;
-    color: #0d6e6e;
-    font-weight: 600;
-    text-decoration: none;
-    border-bottom: 1px dashed #0d6e6e;
-    cursor: pointer;
-    padding: 2px 0;
-  }
-  a.action-link:hover {
-    color: #0a4f4f;
-    border-bottom-style: solid;
-  }
-  .action-btn {
-    display: inline-block;
-    background: #0d6e6e;
-    color: #fff !important;
-    padding: 10px 22px;
-    border-radius: 8px;
-    text-decoration: none !important;
-    font-weight: 600;
-    margin: 6px 8px 6px 0;
-    transition: background 0.2s;
-    border-bottom: none !important;
-  }
-  .action-btn:hover {
-    background: #0a4f4f;
-  }
-  .action-btn.whatsapp {
-    background: #25D366;
-  }
-  .action-btn.whatsapp:hover {
-    background: #1da851;
-  }
-  .footer {
-    text-align: center;
-    margin-top: 32px;
-    padding-top: 20px;
-    border-top: 1px solid #e2edee;
-    font-size: 13px;
-    color: #666;
-  }
-  .lang-content { display: none; }
-  .lang-content.active { display: block; }
-  .contact-line { margin-bottom: 8px; }
-
-  /* ===== NEW: Last Updated Badge ===== */
-  .last-updated-badge {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    background: linear-gradient(135deg, #e8f5f5 0%, #f4f9f9 100%);
-    border-left: 4px solid #0d6e6e;
-    padding: 10px 14px;
-    border-radius: 6px;
-    margin-bottom: 20px;
-    font-size: 14px;
-    color: #0a4f4f;
-    font-weight: 500;
-  }
-  .last-updated-badge .badge-label {
-    font-weight: 700;
-    color: #0d6e6e;
-  }
-  .last-updated-badge .badge-date {
-    background: #0d6e6e;
-    color: #fff;
-    padding: 3px 10px;
-    border-radius: 12px;
-    font-size: 13px;
-    font-weight: 600;
-  }
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102b55">
+  <meta name="description" content="Privacy Policy for Overtime Tracker BD by Tatisaki Labs.">
+  <title>Privacy Policy | Overtime Tracker BD</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --navy: #102b55;
+      --blue: #1769d2;
+      --blue-soft: #edf5ff;
+      --ink: #17243a;
+      --muted: #617087;
+      --line: #e3eaf3;
+      --surface: #ffffff;
+      --page: #f4f7fb;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--page);
+      color: var(--ink);
+      font-family: Inter, "Noto Sans Bengali", "Hind Siliguri", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.75;
+    }
+    .shell { width: min(920px, calc(100% - 32px)); margin: 34px auto; }
+    .hero {
+      background: linear-gradient(135deg, #102b55 0%, #174d91 58%, #1976d2 100%);
+      color: #fff;
+      border-radius: 22px;
+      padding: 34px clamp(22px, 5vw, 48px);
+      box-shadow: 0 16px 38px rgba(16, 43, 85, .16);
+    }
+    .eyebrow { margin: 0 0 8px; color: #c8ddff; font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+    h1 { margin: 0; font-size: clamp(27px, 5vw, 39px); line-height: 1.2; letter-spacing: -.025em; }
+    .subtitle { margin: 12px 0 0; color: #e2edff; font-size: 15px; }
+    .meta { margin-top: 20px; color: #d3e4ff; font-size: 13px; }
+    .language-bar {
+      display: flex; justify-content: flex-end; gap: 8px; margin: 18px 0;
+    }
+    .language-bar button {
+      border: 1px solid #d4deeb; border-radius: 999px; background: #fff; color: var(--navy);
+      padding: 9px 17px; font: inherit; font-size: 14px; font-weight: 700; cursor: pointer;
+    }
+    .language-bar button[aria-pressed="true"] { background: var(--navy); color: #fff; border-color: var(--navy); }
+    main {
+      background: var(--surface); border: 1px solid var(--line); border-radius: 20px;
+      padding: clamp(22px, 5vw, 46px); box-shadow: 0 8px 28px rgba(20, 42, 75, .045);
+    }
+    .intro { color: #41516a; margin: 0 0 26px; }
+    section { padding: 22px 0; border-top: 1px solid var(--line); }
+    section:first-of-type { border-top: 0; padding-top: 0; }
+    h2 { color: var(--navy); font-size: 19px; line-height: 1.4; margin: 0 0 11px; }
+    p { margin: 8px 0; }
+    ul { margin: 9px 0 10px; padding-left: 23px; }
+    li { margin: 5px 0; padding-left: 3px; }
+    a { color: var(--blue); text-decoration: none; overflow-wrap: anywhere; }
+    a:hover { text-decoration: underline; }
+    .note {
+      background: var(--blue-soft); border-left: 4px solid var(--blue); border-radius: 10px;
+      padding: 13px 16px; margin: 14px 0;
+    }
+    .footer { text-align: center; color: var(--muted); font-size: 13px; padding: 22px 8px 6px; }
+    [hidden] { display: none !important; }
+    @media (max-width: 560px) {
+      .shell { width: min(100% - 20px, 920px); margin: 10px auto; }
+      .hero { border-radius: 16px; padding: 27px 21px; }
+      main { border-radius: 16px; padding: 23px 19px; }
+      .language-bar { justify-content: center; }
+    }
+  </style>
 </head>
 <body>
+  <div class="shell">
+    <header class="hero">
+      <p class="eyebrow">Tatisaki Labs</p>
+      <h1 id="page-title">Privacy Policy</h1>
+      <p class="subtitle" id="page-subtitle">Overtime Tracker BD</p>
+      <p class="meta" id="page-meta">Last updated: October 30, 2026</p>
+    </header>
 
-<div class="topbar">
-  <h1 id="pageTitle">গোপনীয়তা নীতিমালা</h1>
-  <div class="lang-switch">
-    <button id="btnBn" class="active" onclick="switchLang('bn')">বাংলা</button>
-    <button id="btnEn" onclick="switchLang('en')">English</button>
-  </div>
-</div>
+    <nav class="language-bar" aria-label="Language selection">
+      <button type="button" id="bn-btn" aria-pressed="false" onclick="setLanguage('bn')">🇧🇩 বাংলা</button>
+      <button type="button" id="en-btn" aria-pressed="true" onclick="setLanguage('en')">🇬🇧 English</button>
+    </nav>
 
-<div class="container">
+    <main>
+      <article id="policy-en" lang="en">
+        <p class="intro">Tatisaki Labs (“we”, “our”, or “us”) respects your privacy. This Privacy Policy explains how Overtime Tracker BD (“the App”) collects, uses, stores, and protects information when you use the App.</p>
 
-  <!-- ===================== BANGLA CONTENT ===================== -->
-  <div id="content-bn" class="lang-content active">
+        <section>
+          <h2>1. Information We Collect</h2>
+          <p>Depending on the features you use and whether you sign in, the App may process the following information:</p>
+          <ul>
+            <li><strong>Account information:</strong> Google account name, email address, profile image (if provided by Google), and Firebase user identifier (UID) when you sign in.</li>
+            <li><strong>Work and profile information:</strong> worker name, workplace or company name, designation, grade, worker/card ID, and related profile settings that you choose to enter.</li>
+            <li><strong>Salary and attendance information:</strong> basic or gross salary, allowances, overtime rate, attendance and absence information, shift, overtime hours, monthly overtime target, attendance-bonus settings, night or tiffin bill details, and related notes.</li>
+            <li><strong>Piece-rate information:</strong> work or item name, quantity produced, rate, date, notes, and calculated piece-rate amounts.</li>
+            <li><strong>Other calculation records:</strong> advance payments, Apon Bazar deductions, calculated earnings, deductions, totals, and saved or deleted records kept in the App’s record or trash features.</li>
+            <li><strong>App preferences and consent records:</strong> language or other saved preferences, Privacy Policy acceptance status, acceptance time, policy version, and related consent audit information.</li>
+            <li><strong>Notification information:</strong> Firebase Cloud Messaging may generate and process an app-specific registration token to support push notification delivery.</li>
+          </ul>
+          <p>We do not ask you to provide information that is unrelated to the App’s work-record and calculation features.</p>
+        </section>
 
-    <!-- NEW: Last Updated auto-injected by JS -->
-    <div class="last-updated-badge">
-      <span class="badge-label">📅 সর্বশেষ আপডেট:</span>
-      <span class="badge-date" id="lastUpdatedBn">—</span>
-    </div>
+        <section>
+          <h2>2. How We Use Information</h2>
+          <p>Information is used to provide and maintain the App’s features, including:</p>
+          <ul>
+            <li>recording attendance, overtime, and piece-rate work;</li>
+            <li>calculating salary, overtime earnings, attendance bonuses, and deductions;</li>
+            <li>displaying monthly summaries and generating digital pay slips;</li>
+            <li>synchronizing your records across supported devices when you sign in and cloud synchronization is available;</li>
+            <li>delivering relevant app notifications and service announcements;</li>
+            <li>protecting the App, verifying app integrity, troubleshooting issues, and responding to support or account-deletion requests.</li>
+          </ul>
+        </section>
 
-    <h2>১. ভূমিকা ও সাধারণ পরিচিতি</h2>
-    <p>Overtime Tracker BD ("আমরা", "আমাদের" বা "অ্যাপ") অ্যাপটি তৈরি ও পরিচালনা করে Tatisaki Labs। প্যাকেজ নাম: com.overtime.bd। আমরা ব্যবহারকারীদের গোপনীয়তা ও ব্যক্তিগত তথ্যের নিরাপত্তাকে সর্বোচ্চ গুরুত্ব দিয়ে থাকি। এই গোপনীয়তা নীতিমালায় স্পষ্টভাবে ব্যাখ্যা করা হয়েছে যে অ্যাপ ব্যবহারের সময় ব্যবহারকারীর কাছ থেকে কী কী তথ্য সংগ্রহ করা হয়, কীভাবে তা সংরক্ষিত ও ব্যবহৃত হয়, এবং ব্যবহারকারীর তার তথ্যের ওপর কী কী অধিকার ও নিয়ন্ত্রণ রয়েছে।</p>
-    <p>অ্যাপটি ব্যবহারের পূর্বে এই নীতিমালাটি সম্পূর্ণ পড়ার অনুরোধ করা হচ্ছে। অ্যাপটি ব্যবহার করার মাধ্যমে আপনি এই গোপনীয়তা নীতিমালায় বর্ণিত শর্তাবলীতে সম্মতি প্রদান করছেন।</p>
+        <section>
+          <h2>3. Local Storage and Cloud Synchronization</h2>
+          <p>The App uses a local Room database on your device to store app records and preferences. This allows supported features to work locally, including when an internet connection is unavailable.</p>
+          <p>When you sign in with Google, the App uses Firebase services to authenticate your account and synchronize supported records with Cloud Firestore. Cloud synchronization requires an internet connection. Data that has not successfully synchronized may remain only on your device.</p>
+          <div class="note"><strong>Important:</strong> Local storage and Firebase cloud synchronization are separate. Please allow synchronization to complete before changing devices, clearing app data, or signing out.</div>
+          <p><strong>Signing out:</strong> Signing out clears the App’s local database from the current device. It does not delete the records stored in your Firebase cloud account. Unsynchronized local records may be lost when local data is cleared, so synchronize your latest records before signing out.</p>
+          <p><strong>Android system backup:</strong> The App allows Android system backup and device-transfer features. Depending on your Android version, device settings, and backup configuration, the App’s database and selected preferences may be included in an Android backup or transferred to another device. This is an Android operating-system feature and is separate from Firebase cloud synchronization.</p>
+        </section>
 
-    <h2>২. সংগৃহীত তথ্যের ধরন</h2>
-    <p>আমাদের অ্যাপটি সম্পূর্ণ কার্যকরভাবে ব্যবহারের জন্য ব্যবহারকারী সরাসরি যে তথ্যগুলো এন্ট্রি দেন কেবল সেগুলোই সংগ্রহ করা হয়:</p>
+        <section>
+          <h2>4. Third-Party Services</h2>
+          <p>The App uses Google and Firebase services to support core functionality. Depending on the feature, these may include:</p>
+          <ul>
+            <li><strong>Google Sign-In / Firebase Authentication</strong> for account authentication;</li>
+            <li><strong>Firebase Cloud Firestore</strong> for cloud storage and synchronization;</li>
+            <li><strong>Firebase Cloud Messaging (FCM)</strong> for push notifications;</li>
+            <li><strong>Firebase App Check and Google Play Integrity</strong> to help verify that requests come from an authentic app environment.</li>
+          </ul>
+          <p>These providers process information under their own terms and privacy policies. We do not sell your personal information to third parties.</p>
+          <p>For more information, please review <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google’s Privacy Policy</a> and <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy and Security information</a>.</p>
+        </section>
 
-    <h3>ক. প্রোফাইল ও পরিচিতিমূলক তথ্য</h3>
-    <ul>
-      <li>শ্রমিক বা কর্মীর নাম</li>
-      <li>প্রতিষ্ঠানের নাম</li>
-      <li>পদবি ও গ্রেড</li>
-      <li>কর্মী বা কার্ড আইডি</li>
-      <li>গুগল অ্যাকাউন্ট সাইন-ইন করলে: নাম, ইমেইল ঠিকানা ও প্রোফাইল ছবি</li>
-    </ul>
+        <section>
+          <h2>5. Notifications</h2>
+          <p>The App may provide local reminders and push notifications, such as work-record reminders and important service announcements. Local reminders are scheduled on your device. Push notifications are delivered using Firebase Cloud Messaging and may depend on your device settings, network connection, and notification permissions.</p>
+          <p>You can manage notification permissions through your device settings. Disabling notifications may prevent you from receiving reminders or announcements.</p>
+        </section>
 
-    <h3>খ. আর্থিক ও বেতন কাঠামো</h3>
-    <ul>
-      <li>মূল বেতন ও মোট বেতন</li>
-      <li>বাড়িভাড়া, চিকিৎসা ভাতা, যাতায়াত ও খাদ্য ভাতা</li>
-      <li>প্রতি ঘণ্টার ওভারটাইম রেট</li>
-      <li>নাইট বিল ও টিফিন বিলের দৈনিক রেট</li>
-      <li>হাজিরা বোনাস এবং অনুমোদিত অনুপস্থিতি লিমিট</li>
-    </ul>
+        <section>
+          <h2>6. PDF Pay Slips and Exported Files</h2>
+          <p>If you use the pay-slip feature, the App can generate a PDF file and save it to your device’s Downloads folder. The exported file is stored by Android outside the App’s local database.</p>
+          <p>PDF files already saved to Downloads are not automatically deleted when you sign out or use the App’s record-deletion feature. You are responsible for deleting exported files from your device when you no longer need them.</p>
+        </section>
 
-    <h3>গ. কাজের সময় ও উপস্থিতি লগ</h3>
-    <ul>
-      <li>প্রতিদিনের ডিউটির তারিখ ও মাস-বছর</li>
-      <li>ওভারটাইমের মোট ঘণ্টা</li>
-      <li>শিফটের ধরন (নিয়মিত, দিন, রাত, ছুটির দিন, সাপ্তাহিক ছুটি, সাময়িক ছুটি, অনুপস্থিত)</li>
-      <li>নাইট বিল এবং টিফিন বিল পাওয়া গেছে কিনা</li>
-      <li>কাজের সংক্ষিপ্ত মন্তব্য বা নোট</li>
-      <li>মাসিক অর্জিত মোট আনুমানিক উপার্জনের হিসাব</li>
-    </ul>
+        <section>
+          <h2>7. Data Sharing and Disclosure</h2>
+          <p>We do not sell, rent, or trade your personal information. Information may be processed or disclosed only as reasonably necessary to:</p>
+          <ul>
+            <li>provide the Google and Firebase services described in this Policy;</li>
+            <li>protect the security, integrity, and availability of the App;</li>
+            <li>comply with applicable law, legal process, or a valid request from a competent authority; or</li>
+            <li>investigate suspected fraud, misuse, or security incidents.</li>
+          </ul>
+          <p>Your work and salary records are intended for your personal use within the App. Do not share your Google account or device access with anyone you do not trust.</p>
+        </section>
 
-    <h3>ঘ. পিস-রেট উৎপাদন হিসাব</h3>
-    <ul>
-      <li>কাজের বা পার্টসের নাম (যেমন: কলার তৈরি, পকেট জয়েন্ট ইত্যাদি)</li>
-      <li>উৎপাদিত মোট পিসের সংখ্যা</li>
-      <li>প্রতি পিসের দর বা রেট</li>
-      <li>কাজের তারিখ ও নোট</li>
-      <li>কাজের সংক্ষিপ্ত মন্তব্য বা নোট</li>
-    </ul>
+        <section>
+          <h2>8. Data Retention and Deletion</h2>
+          <p>Local records remain on your device until you delete them, clear the App’s data, uninstall the App, or otherwise remove them through your device. Cloud records remain associated with your Firebase account until deleted through the App where supported or through a verified account-deletion request.</p>
+          <p><strong>Trash Records Retention:</strong> Records moved to the App’s Trash are kept temporarily for up to 24 hours. After 24 hours, the App automatically and permanently deletes the trashed records from the device’s local storage and, where cloud synchronization applies, the associated Cloud Firestore trash records. Once permanently deleted, these records can no longer be restored through the App.</p>
+          <p><strong>Deleting records in the App:</strong> The record-deletion feature removes supported local records and attempts to remove the associated cloud records. This action is not the same as deleting your Firebase Authentication account. Some account-related consent information may remain until the account-deletion process is completed.</p>
+          <p><strong>Account &amp; Data Deletion Request:</strong> You can request the deletion of your Overtime Tracker BD account and associated personal data using either of the following methods:</p>
+          <p><strong>Option 1 – Website:</strong> Visit our <a href="https://mahmudappsofficial-072.github.io/overtime-tracker-bd-account-deletion/" target="_blank" rel="noopener noreferrer">Account &amp; Data Deletion</a> page and follow the instructions to submit your deletion request.</p>
+          <p><strong>Option 2 – Email:</strong> Send an account and data deletion request to <a href="mailto:supporttatisakilabs@gmail.com?subject=Overtime%20Tracker%20BD%20-%20Account%20%26%20Data%20Deletion%20Request">supporttatisakilabs@gmail.com</a> using the email address associated with your App account. Please use “Account &amp; Data Deletion Request” as the email subject. We may ask for reasonable information to verify that you own the account.</p>
+          <p>After successful verification, we manually process the request and aim to delete the Firebase Authentication account and associated cloud data within <strong>7 business days</strong>. If we need additional information to verify the request, processing time may be extended until verification is complete.</p>
+          <p>Account deletion does not automatically remove PDF files previously exported to your device’s Downloads folder or copies retained independently by Android system backup. You may need to delete those files or manage your device backup separately.</p>
+        </section>
 
-    <div class="note"><strong>গুরুত্বপূর্ণ তথ্য:</strong> অ্যাপটি ব্যবহারকারীর ডিভাইসের কোনো সূক্ষ্ম ভৌগোলিক অবস্থান (GPS Location), ক্যামেরা, কন্টাক্ট লিস্ট, ফটো গ্যালারি বা গোপনীয় ফাইল অ্যাক্সেস করে না। এমনকি বিজ্ঞাপন সম্পর্কিত কোনো ডিভাইস আইডেন্টিফায়ার (Advertising ID) সংগ্রহ বা ট্র্যাকিং করা হয় না।</div>
+        <section>
+          <h2>9. Data Security</h2>
+          <p>We use reasonable technical and organizational measures intended to protect information, including Firebase authentication, access controls, and app-integrity checks. However, no method of electronic storage or transmission is completely secure. You are responsible for keeping your Google account and device secure.</p>
+        </section>
 
-    <h2>৩. তথ্য ব্যবহারের উদ্দেশ্য</h2>
-    <ul>
-      <li><strong>শ্রমিকদের হিসাব সংরক্ষণ:</strong> বাংলাদেশ শ্রম আইন ২০০৬ (ধারা ১০৮) অনুযায়ী সঠিক ওভারটাইম মজুরি ও মাসিক বেতন স্বয়ংক্রিয়ভাবে হিসাব করতে।</li>
-      <li><strong>ডিজিটাল পে-স্লিপ তৈরি:</strong> ব্যবহারকারী যাতে মাস শেষে তার উপার্জনের পূর্ণাঙ্গ হিসাব দেখতে এবং ডাউনলোড ফোল্ডারে পিডিএফ (PDF) ফরম্যাটে পে-স্লিপ সংরক্ষণ করতে পারেন।</li>
-      <li><strong>ক্লাউড ব্যাকআপ ও পুনরুদ্ধার:</strong> ফোন পরিবর্তন বা হারিয়ে গেলেও যাতে গুগল অ্যাকাউন্টে লগইন করে পূর্বের সব ওভারটাইম ও স্যালারি রেকর্ড পুনরায় ফিরিয়ে আনা যায়।</li>
-      <li><strong>দৈনিক রিমাইন্ডার ও নোটিফিকেশন:</strong> ওভারটাইম বা ডিউটির হিসাব লিখতে ভুলে না যাওয়ার জন্য, প্রতিদিন সন্ধ্যা ও রাতে স্থানীয় অ্যালার্মের মাধ্যমে নোটিফিকেশন প্রদান করা।</li>
-      <li><strong>অ্যাপের নিরাপত্তা:</strong> Google Play Integrity ও Firebase App Check-এর মাধ্যমে অ্যাপটি কোনো পরিবর্তিত বা ভুয়া সংস্করণ কিনা তা যাচাই করতে।</li>
-    </ul>
+        <section>
+          <h2>10. Children’s Privacy</h2>
+          <p>The App is designed for people who need to record work attendance, overtime, and related earnings. It is not directed to children. We do not knowingly collect personal information from children. If you believe a child has provided personal information through the App, please contact us so that we can review the matter.</p>
+        </section>
 
-    <h2>৪. ডাটা সংরক্ষণ ও নিরাপত্তা</h2>
-    <p><strong>১. লোকাল সংরক্ষণ (Local Device Storage):</strong> ব্যবহারকারীর সব ডাটা প্রাথমিকভাবে ডিভাইসের অভ্যন্তরীণ Room ডাটাবেসে সংরক্ষিত হয়। ইন্টারনেট সংযোগ না থাকলেও অফলাইনে অ্যাপটি নির্বিঘ্নে কাজ করে।</p>
-    <p><strong>২. ক্লাউড ব্যাকআপ (Firebase Cloud Firestore):</strong> ব্যবহারকারী যদি প্রোফাইল স্ক্রিন থেকে "Sign in with Google" করে ক্লাউড সিঙ্ক চালু করেন, তবেই কেবল তার ডাটা Google-এর বিশ্বস্ত ক্লাউড সার্ভার Firebase Firestore-এ ট্রান্সফার ও স্টোর হয়। ডাটা ট্রান্সমিশনের ক্ষেত্রে ইন্ডাস্ট্রি স্ট্যান্ডার্ড HTTPS/TLS এনক্রিপশন ব্যবহৃত হয়।</p>
-    <p><strong>৩. কঠোর নিরাপত্তা নীতিমালা:</strong> আমাদের Firestore ডাটাবেসের সিকিউরিটি রুলস অনুযায়ী, প্রতিটি ব্যবহারকারীর ডাটা তাদের নিজস্ব ইউনিক ইউজার আইডি দ্বারা লক করা থাকে। ফলে অন্য কোনো ব্যবহারকারী আপনার ডাটা দেখতে বা পরিবর্তন করতে পারে না।</p>
+        <section>
+          <h2>11. Changes to This Privacy Policy</h2>
+          <p>We may update this Privacy Policy when the App’s features, services, or legal requirements change. The revised version will be published on this page with an updated “Last updated” date. Please review this page periodically. Where required, we will request renewed consent through the App.</p>
+        </section>
 
-    <h2>৫. তৃতীয় পক্ষের সার্ভিসসমূহ</h2>
-    <p>আমাদের অ্যাপটি সুষ্ঠুভাবে পরিচালনার জন্য বিশ্বখ্যাত Google ও Firebase-এর নিচের অফিসিয়াল সার্ভিসগুলো ব্যবহার করে। প্রতিটি সার্ভিসের নিজস্ব গোপনীয়তা নীতিমালা রয়েছে:</p>
-    <table>
-      <tr><th>সার্ভিসের নাম</th><th>ব্যবহারের কারণ</th></tr>
-      <tr><td>Firebase Authentication &amp; Google Sign-In</td><td>নিরাপদ পরিচয় যাচাই ও অ্যাকাউন্ট সাইন-ইন</td></tr>
-      <tr><td>Google Cloud Firestore</td><td>ক্লাউডে ওভারটাইম ও স্যালারি ব্যাকআপ সংরক্ষণ</td></tr>
-      <tr><td>Firebase Cloud Messaging (FCM)</td><td>অ্যাপ আপডেট ও গুরুত্বপূর্ণ নোটিফিকেশন প্রদান</td></tr>
-      <tr><td>Firebase App Check &amp; Google Play Integrity</td><td>অ্যাপের নিরাপত্তা ও প্রতারণা রোধে ডিভাইস যাচাই</td></tr>
-    </table>
-    <p>* আমাদের অ্যাপে কোনো বিজ্ঞাপন নেটওয়ার্ক (যেমন AdMob, Facebook Audience Network) বা ট্র্যাকিং অ্যানালিটিক্স টুল অন্তর্ভুক্ত নেই।</p>
+        <section>
+          <h2>12. Contact Us</h2>
+          <p>If you have questions, privacy concerns, or an account-deletion request, contact:</p>
+          <p><strong>Tatisaki Labs</strong><br>
+          App: Overtime Tracker BD<br>
+          Email: <a href="mailto:supporttatisakilabs@gmail.com">supporttatisakilabs@gmail.com</a><br>
+          Privacy Policy: <a href="https://mahmudappsofficial-072.github.io/overtime-tracker-privacy-policy/">https://mahmudappsofficial-072.github.io/overtime-tracker-privacy-policy/</a></p>
+        </section>
+      </article>
 
-    <h2>৬. ডাটা শেয়ারিং ও ডিসক্লোজার</h2>
-    <p><strong>আমরা আপনার কোনো ডাটা বিক্রি করি না:</strong> ওভারটাইম ট্র্যাকার বিডি কোনো অবস্থাতেই কোনো বিজ্ঞাপনদাতা, বাণিজ্যিক প্রতিষ্ঠান বা অন্য কোনো তৃতীয় পক্ষের কাছে আপনার ব্যক্তিগত বা আর্থিক তথ্য বিক্রি, ভাড়া বা বিনিময় করে না।</p>
-    <p><strong>আইনি বাধ্যবাধকতা ব্যতীত:</strong> দেশের প্রচলিত কোনো আদালত বা আইন প্রয়োগকারী সংস্থার আইনানুগ বাধ্যবাধকতা ছাড়া ব্যবহারকারীর ব্যক্তিগত ডাটা কাউকে প্রদান করা হয় না।</p>
+      <article id="policy-bn" lang="bn" hidden>
+        <p class="intro">Tatisaki Labs (“আমরা”, “আমাদের”) আপনার গোপনীয়তাকে সম্মান করে। আপনি Overtime Tracker BD (“অ্যাপ”) ব্যবহার করলে কোন তথ্য সংগ্রহ, ব্যবহার, সংরক্ষণ ও সুরক্ষা করা হয়—এই গোপনীয়তা নীতিতে তা ব্যাখ্যা করা হয়েছে।</p>
 
-    <h2>৭. অ্যাকাউন্ট ও ডাটা ডিলিট</h2>
-    <p>Google Play-এর ব্যবহারকারী সুরক্ষা নীতি অনুযায়ী ব্যবহারকারীর তার সম্পূর্ণ অ্যাকাউন্ট ও সংরক্ষিত ডাটা মুছে ফেলার পূর্ণ অধিকার রয়েছে:</p>
+        <section>
+          <h2>১. আমরা যেসব তথ্য সংগ্রহ করি</h2>
+          <p>আপনি অ্যাপের কোন ফিচার ব্যবহার করছেন এবং সাইন ইন করেছেন কি না, তার ওপর ভিত্তি করে অ্যাপ নিম্নলিখিত তথ্য প্রক্রিয়া করতে পারে:</p>
+          <ul>
+            <li><strong>অ্যাকাউন্টের তথ্য:</strong> Google অ্যাকাউন্টের নাম, ইমেইল ঠিকানা, Google থেকে পাওয়া প্রোফাইল ছবি (যদি থাকে) এবং সাইন ইন করার সময় Firebase User ID (UID)।</li>
+            <li><strong>কর্মী ও প্রোফাইলের তথ্য:</strong> কর্মীর নাম, কর্মস্থল বা প্রতিষ্ঠানের নাম, পদবি, গ্রেড, কর্মী/কার্ড আইডি এবং আপনার দেওয়া সংশ্লিষ্ট প্রোফাইল সেটিংস।</li>
+            <li><strong>বেতন ও হাজিরার তথ্য:</strong> মূল বা মোট বেতন, ভাতা, ওভারটাইমের হার, হাজিরা ও অনুপস্থিতির তথ্য, শিফট, ওভারটাইমের ঘণ্টা, মাসিক ওভারটাইমের লক্ষ্যমাত্রা, হাজিরা বোনাসের সেটিংস, নাইট বা টিফিন বিলের তথ্য এবং সংশ্লিষ্ট নোট।</li>
+            <li><strong>পিস রেটের তথ্য:</strong> কাজ বা আইটেমের নাম, উৎপাদিত পিসের সংখ্যা, প্রতি পিসের হার, তারিখ, নোট এবং হিসাব করা পিস রেটের অর্থ।</li>
+            <li><strong>অন্যান্য হিসাবের রেকর্ড:</strong> অগ্রিম টাকা, আপন বাজার কর্তন, হিসাব করা আয়, কর্তন, মোট পরিমাণ এবং অ্যাপের রেকর্ড বা ট্র্যাশ ফিচারে রাখা সংরক্ষিত/মুছে ফেলা রেকর্ড।</li>
+            <li><strong>অ্যাপের পছন্দ ও সম্মতির তথ্য:</strong> ভাষা বা অন্যান্য সংরক্ষিত পছন্দ, Privacy Policy গ্রহণের অবস্থা, গ্রহণের সময়, নীতিমালার সংস্করণ এবং সংশ্লিষ্ট সম্মতির রেকর্ড।</li>
+            <li><strong>নোটিফিকেশনের তথ্য:</strong> পুশ নোটিফিকেশন পাঠানোর সুবিধার জন্য Firebase Cloud Messaging অ্যাপ-নির্দিষ্ট রেজিস্ট্রেশন টোকেন তৈরি ও প্রক্রিয়া করতে পারে।</li>
+          </ul>
+          <p>অ্যাপের কাজের রেকর্ড ও হিসাব-নিকাশের ফিচারের সঙ্গে সম্পর্কহীন তথ্য দিতে আপনাকে বলা হয় না।</p>
+        </section>
 
-    <h3>ক. তাৎক্ষণিক অ্যাপের ভেতর থেকে ডিলিট:</h3>
-    <p>আপনি অ্যাপের (প্রোফাইল) স্ক্রিনের উপরে অবস্থিত (সেটিংস) আইকনে ট্যাপ করে "Delete All (সকল ডাটা মুছুন)" বাটনে চাপ দিয়ে তাৎক্ষণিকভাবে আপনার ডিভাইস এবং ক্লাউড ফায়ারস্টোর থেকে সমস্ত ওভারটাইম রেকর্ড, পিস-রেট হিসাব ও প্রোফাইল ডাটা চিরতরে মুছে ফেলতে পারেন।</p>
+        <section>
+          <h2>২. আমরা তথ্য কীভাবে ব্যবহার করি</h2>
+          <p>অ্যাপের ফিচার পরিচালনা ও উন্নত করার জন্য তথ্য ব্যবহার করা হয়, যেমন:</p>
+          <ul>
+            <li>হাজিরা, ওভারটাইম ও পিস রেটের কাজের হিসাব রাখা;</li>
+            <li>বেতন, ওভারটাইমের আয়, হাজিরা বোনাস ও কর্তন হিসাব করা;</li>
+            <li>মাসিক সারসংক্ষেপ দেখানো এবং ডিজিটাল পে-স্লিপ তৈরি করা;</li>
+            <li>আপনি সাইন ইন করলে এবং ক্লাউড সিঙ্ক সুবিধা চালু থাকলে সমর্থিত ডেটা বিভিন্ন ডিভাইসে সিঙ্ক করা;</li>
+            <li>প্রাসঙ্গিক অ্যাপ নোটিফিকেশন ও গুরুত্বপূর্ণ ঘোষণা পাঠানো;</li>
+            <li>অ্যাপের নিরাপত্তা, অ্যাপের সত্যতা যাচাই, সমস্যা সমাধান এবং সাপোর্ট বা অ্যাকাউন্ট মুছে ফেলার অনুরোধ পরিচালনা করা।</li>
+          </ul>
+        </section>
 
-    <h3>খ. শুধুমাত্র লোকাল ডাটা মুছে ফেলার নিয়ম (Sign Out):</h3>
-    <p>আপনি যদি ক্লাউডের ব্যাকআপ অক্ষুণ্ণ রেখে শুধুমাত্র ব্যবহৃত মোবাইল ফোন থেকে সমস্ত হিসাব মুছে ফেলতে চান, তবে Profile স্ক্রিন থেকে "Sign Out" করুন। সাইন আউট করার সাথে সাথে অ্যাপের কোড ডিভাইসের লোকাল ডাটাবেস সম্পূর্ণভাবে পরিষ্কার করে দেয়।</p>
+        <section>
+          <h2>৩. ফোনে ডেটা সংরক্ষণ ও ক্লাউড সিঙ্ক</h2>
+          <p>অ্যাপ আপনার ডিভাইসে Room Database ব্যবহার করে অ্যাপের রেকর্ড ও পছন্দের সেটিংস সংরক্ষণ করে। ফলে ইন্টারনেট সংযোগ না থাকলেও সমর্থিত কিছু ফিচার ফোনে ব্যবহার করা যায়।</p>
+          <p>Google দিয়ে সাইন ইন করলে অ্যাপ অ্যাকাউন্ট যাচাই এবং সমর্থিত রেকর্ড Cloud Firestore-এ সিঙ্ক করার জন্য Firebase ব্যবহার করে। ক্লাউড সিঙ্কের জন্য ইন্টারনেট প্রয়োজন। যে ডেটা সফলভাবে সিঙ্ক হয়নি, তা শুধু আপনার ফোনে থাকতে পারে।</p>
+          <div class="note"><strong>গুরুত্বপূর্ণ:</strong> ফোনের লোকাল স্টোরেজ ও Firebase ক্লাউড সিঙ্ক আলাদা ব্যবস্থা। ফোন পরিবর্তন, অ্যাপের ডেটা ক্লিয়ার বা সাইন আউট করার আগে সর্বশেষ রেকর্ড সিঙ্ক সম্পন্ন হয়েছে কি না নিশ্চিত করুন।</div>
+          <p><strong>সাইন আউট:</strong> সাইন আউট করলে বর্তমান ডিভাইসের অ্যাপের লোকাল ডেটাবেস মুছে যায়। তবে Firebase ক্লাউড অ্যাকাউন্টে থাকা রেকর্ড মুছে যায় না। সিঙ্ক না হওয়া লোকাল রেকর্ড হারিয়ে যেতে পারে। তাই সাইন আউটের আগে সর্বশেষ ডেটা সিঙ্ক করুন।</p>
+          <p><strong>Android System Backup:</strong> অ্যাপে Android-এর সিস্টেম ব্যাকআপ ও ডিভাইস ট্রান্সফার ফিচার চালু রাখার অনুমতি রয়েছে। Android সংস্করণ, ডিভাইসের সেটিংস ও ব্যাকআপ কনফিগারেশনের ওপর নির্ভর করে অ্যাপের ডেটাবেস এবং নির্বাচিত সেটিংস Android ব্যাকআপে অন্তর্ভুক্ত বা অন্য ডিভাইসে স্থানান্তরিত হতে পারে। এটি Android অপারেটিং সিস্টেমের সুবিধা এবং Firebase ক্লাউড সিঙ্ক থেকে আলাদা।</p>
+        </section>
 
-    <h3>গ. ডেডিকেটেড ডিলিশন ওয়েব পেজ ও ইমেইল অনুরোধ:</h3>
-    <p>আপনার ফোন নষ্ট বা আনইনস্টল হয়ে গেলেও আপনি আমাদের অফিসিয়াল অ্যাকাউন্ট ডিলিশন পেজে গিয়ে অনুরোধ করতে পারেন:</p>
-    <p><a class="action-btn" href="https://mahmudappsofficial-072.github.io/overtime-tracker-bd-account-deletion/" target="_blank" rel="noopener">Account Delete Page</a></p>
-    <p><strong>Email support:</strong> <a class="action-link" href="mailto:supporttatisakilabs@gmail.com">supporttatisakilabs@gmail.com</a></p>
+        <section>
+          <h2>৪. তৃতীয় পক্ষের সেবা</h2>
+          <p>অ্যাপের মূল ফিচার পরিচালনার জন্য Google ও Firebase-এর কিছু সেবা ব্যবহার করা হয়। ফিচার অনুযায়ী এর মধ্যে থাকতে পারে:</p>
+          <ul>
+            <li><strong>Google Sign-In / Firebase Authentication:</strong> অ্যাকাউন্ট যাচাইয়ের জন্য;</li>
+            <li><strong>Firebase Cloud Firestore:</strong> ক্লাউডে তথ্য সংরক্ষণ ও সিঙ্ক করার জন্য;</li>
+            <li><strong>Firebase Cloud Messaging (FCM):</strong> পুশ নোটিফিকেশন পাঠানোর জন্য;</li>
+            <li><strong>Firebase App Check ও Google Play Integrity:</strong> অনুরোধটি আসল অ্যাপ পরিবেশ থেকে এসেছে কি না যাচাইয়ে সহায়তার জন্য।</li>
+          </ul>
+          <p>এই সেবাদাতারা নিজ নিজ শর্তাবলি ও গোপনীয়তা নীতি অনুযায়ী তথ্য প্রক্রিয়া করে। আমরা আপনার ব্যক্তিগত তথ্য তৃতীয় পক্ষের কাছে বিক্রি করি না।</p>
+          <p>বিস্তারিত জানতে <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a> এবং <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy and Security</a> পড়ুন।</p>
+        </section>
 
-    <p><strong>সময়সীমা ও কার্যপ্রণালী (Timeframe):</strong> অনুরোধ যাচাইয়ের পর সর্বোচ্চ ৭ কর্মদিবসের (7 Working Days) মধ্যে ব্যবহারকারীর প্রোফাইল তথ্য, স্যালারি সেটিংস, ওভারটাইম ও শিফট লগ, পিস-রেট রেকর্ড এবং গুগল সাইন-ইন ইউজার আইডি ক্লাউড ফায়ারস্টোর ও সার্ভার থেকে স্থায়ীভাবে এবং অপ্রত্যাবর্তনযোগ্যভাবে (permanently and irreversibly) সম্পূর্ণ ডিলিট করা হয়।</p>
+        <section>
+          <h2>৫. নোটিফিকেশন</h2>
+          <p>অ্যাপ কাজের রেকর্ড রাখার রিমাইন্ডার এবং গুরুত্বপূর্ণ ঘোষণা পাঠাতে পারে। লোকাল রিমাইন্ডার আপনার ডিভাইসেই নির্ধারিত হয়। পুশ নোটিফিকেশন Firebase Cloud Messaging-এর মাধ্যমে পাঠানো হয় এবং এটি ডিভাইসের সেটিংস, ইন্টারনেট সংযোগ ও নোটিফিকেশন পারমিশনের ওপর নির্ভর করতে পারে।</p>
+          <p>ডিভাইসের সেটিংস থেকে নোটিফিকেশন পারমিশন নিয়ন্ত্রণ করতে পারবেন। নোটিফিকেশন বন্ধ করলে রিমাইন্ডার বা ঘোষণা নাও পেতে পারেন।</p>
+        </section>
 
-    <h2>৮. শিশুদের গোপনীয়তা (Children's Privacy)</h2>
-    <p>আমাদের অ্যাপটি ১৮ বছরের কম বয়সী শিশুদের জন্য উদ্দিষ্ট নয়। অ্যাপটি মূলত পোশাক ও উৎপাদন খাতের প্রাপ্তবয়স্ক শ্রমিক-কর্মচারীদের জন্য তৈরি। আমরা জেনেশুনে ১৮ বছরের কম বয়সী শিশুদের কোনো তথ্য সংগ্রহ করি না। যদি কোনো অভিভাবক জানতে পারেন যে তার অপ্রাপ্তবয়স্ক সন্তান ভুলবশত অ্যাপে তথ্য প্রদান করেছে, তবে অনুগ্রহ করে আমাদের সাথে যোগাযোগ করুন, supporttatisakilabs@gmail.com আমরা তাৎক্ষণিকভাবে তা মুছে ফেলব।</p>
+        <section>
+          <h2>৬. PDF পে-স্লিপ ও এক্সপোর্ট করা ফাইল</h2>
+          <p>পে-স্লিপ ফিচার ব্যবহার করলে অ্যাপ PDF ফাইল তৈরি করে আপনার ডিভাইসের Downloads ফোল্ডারে সংরক্ষণ করতে পারে। এক্সপোর্ট করা ফাইলটি অ্যাপের লোকাল ডেটাবেসের বাইরে Android-এর মাধ্যমে সংরক্ষিত হয়।</p>
+          <p>Downloads ফোল্ডারে আগে থেকে সংরক্ষিত PDF ফাইল সাইন আউট বা অ্যাপের রেকর্ড মুছে ফেললে স্বয়ংক্রিয়ভাবে মুছে যায় না। প্রয়োজন শেষ হলে আপনাকে ডিভাইস থেকে ফাইলগুলো নিজে মুছে ফেলতে হবে।</p>
+        </section>
 
-    <h2>৯. নীতিমালা পরিবর্তন</h2>
-    <p>আমরা সময় সময় আমাদের প্রাইভেসি পলিসি আপডেট বা পরিমার্জন করতে পারি। নীতিমালায় কোনো তাৎপর্যপূর্ণ পরিবর্তন আনা হলে অ্যাপের ভেতর অথবা নোটিফিকেশনের মাধ্যমে অবহিত করা হবে এবং এই ওয়েব পেজে "সর্বশেষ আপডেট" তারিখ পরিবর্তন করা হবে।</p>
+        <section>
+          <h2>৭. তথ্য শেয়ার ও প্রকাশ</h2>
+          <p>আমরা আপনার ব্যক্তিগত তথ্য বিক্রি, ভাড়া বা বাণিজ্যিকভাবে বিনিময় করি না। যুক্তিসংগত প্রয়োজন ছাড়া তথ্য শেয়ার বা প্রকাশ করা হয় না। প্রয়োজন হলে নিম্নলিখিত কারণে তথ্য প্রক্রিয়া বা প্রকাশ করা হতে পারে:</p>
+          <ul>
+            <li>এই নীতিতে উল্লেখ করা Google ও Firebase সেবা পরিচালনা;</li>
+            <li>অ্যাপের নিরাপত্তা, অখণ্ডতা ও কার্যকারিতা রক্ষা;</li>
+            <li>প্রযোজ্য আইন, আইনি প্রক্রিয়া বা উপযুক্ত কর্তৃপক্ষের বৈধ অনুরোধ পালন;</li>
+            <li>প্রতারণা, অপব্যবহার বা নিরাপত্তাজনিত ঘটনা তদন্ত।</li>
+          </ul>
+          <p>আপনার কাজ ও বেতনের রেকর্ড অ্যাপের মধ্যে আপনার ব্যক্তিগত ব্যবহারের জন্য। যাকে বিশ্বাস করেন না, তার সঙ্গে Google অ্যাকাউন্ট বা ফোনের প্রবেশাধিকার শেয়ার করবেন না।</p>
+        </section>
 
-    <h2>১০. যোগাযোগ ও সহায়তা</h2>
-    <p>এই গোপনীয়তা নীতি বা আপনার সংরক্ষিত ডাটা সম্পর্কিত যেকোনো প্রশ্ন, অভিযোগ বা পরামর্শের জন্য নির্দ্বিধায় আমাদের সাথে যোগাযোগ করতে পারেন:</p>
-    <p class="contact-line"><strong>অ্যাপ নাম:</strong> ওভারটাইম ট্রাকার বিডি</p>
-    <p class="contact-line"><strong>ডেভেলপার:</strong> Tatisaki Labs</p>
-    <p class="contact-line"><strong>অফিসিয়াল সাপোর্ট ইমেইল:</strong> <a class="action-link" href="mailto:supporttatisakilabs@gmail.com">supporttatisakilabs@gmail.com</a></p>
-    <p class="contact-line"><strong>হোয়াটসঅ্যাপ সাপোর্ট:</strong> <a class="action-btn whatsapp" href="https://wa.me/8801988697470" target="_blank" rel="noopener">WhatsApp Support</a></p>
-    <p class="contact-line"><strong>প্যাকেজ আইডি:</strong> com.overtime.bd</p>
+        <section>
+          <h2>৮. তথ্য সংরক্ষণ ও মুছে ফেলা</h2>
+          <p>ফোনের লোকাল রেকর্ড আপনি নিজে মুছে ফেলা, অ্যাপের ডেটা ক্লিয়ার, অ্যাপ আনইনস্টল বা ডিভাইসের অন্য কোনো ব্যবস্থায় সরানো পর্যন্ত ফোনে থাকতে পারে। Firebase ক্লাউডের রেকর্ড অ্যাকাউন্টের সঙ্গে যুক্ত থাকে, যতক্ষণ না অ্যাপের সমর্থিত ফিচার বা যাচাইকৃত অ্যাকাউন্ট মুছে ফেলার অনুরোধের মাধ্যমে তা মুছে ফেলা হয়।</p>
+          <p><strong>ট্র্যাশের রেকর্ড সংরক্ষণ:</strong> অ্যাপের Trash-এ সরানো রেকর্ড সর্বোচ্চ ২৪ ঘণ্টা পর্যন্ত সাময়িকভাবে সংরক্ষিত থাকে। ২৪ ঘণ্টা পার হলে অ্যাপ স্বয়ংক্রিয়ভাবে ফোনের লোকাল স্টোরেজ থেকে এবং ক্লাউড সিঙ্ক প্রযোজ্য ক্ষেত্রে Cloud Firestore-এর সংশ্লিষ্ট Trash রেকর্ড স্থায়ীভাবে মুছে ফেলে। স্থায়ীভাবে মুছে ফেলার পর অ্যাপের মাধ্যমে সেই রেকর্ড আর পুনরুদ্ধার করা যাবে না।</p>
+          <p><strong>অ্যাপের রেকর্ড মুছে ফেলা:</strong> অ্যাপের রেকর্ড মুছে ফেলার ফিচার সমর্থিত লোকাল রেকর্ড মুছে দেয় এবং সংশ্লিষ্ট ক্লাউড রেকর্ড মুছে ফেলার চেষ্টা করে। এই কাজ Firebase Authentication অ্যাকাউন্ট মুছে ফেলার সমান নয়। অ্যাকাউন্ট মুছে ফেলার প্রক্রিয়া সম্পন্ন না হওয়া পর্যন্ত কিছু অ্যাকাউন্ট-সম্পর্কিত সম্মতির তথ্য থেকে যেতে পারে।</p>
+          <p><strong>অ্যাকাউন্ট ও ডেটা মুছে ফেলার অনুরোধ:</strong> আপনি নিচের যেকোনো একটি পদ্ধতি ব্যবহার করে আপনার Overtime Tracker BD অ্যাকাউন্ট এবং সংশ্লিষ্ট ব্যক্তিগত ডেটা মুছে ফেলার অনুরোধ জানাতে পারবেন:</p>
+          <p><strong>পদ্ধতি ১ – ওয়েবসাইট:</strong> আমাদের <a href="https://mahmudappsofficial-072.github.io/overtime-tracker-bd-account-deletion/" target="_blank" rel="noopener noreferrer">Account &amp; Data Deletion</a> পেজে প্রবেশ করুন এবং অ্যাকাউন্ট ও ডেটা মুছে ফেলার অনুরোধ জমা দিতে সেখানে দেওয়া নির্দেশনা অনুসরণ করুন।</p>
+          <p><strong>পদ্ধতি ২ – ইমেইল:</strong> আপনার অ্যাপ অ্যাকাউন্টের সঙ্গে যুক্ত ইমেইল ঠিকানা ব্যবহার করে <a href="mailto:supporttatisakilabs@gmail.com?subject=Overtime%20Tracker%20BD%20-%20Account%20%26%20Data%20Deletion%20Request">supporttatisakilabs@gmail.com</a> ঠিকানায় অ্যাকাউন্ট ও ডেটা মুছে ফেলার অনুরোধ পাঠান। ইমেইলের Subject-এ “Account &amp; Data Deletion Request” লিখুন। অ্যাকাউন্টের মালিকানা যাচাই করার জন্য প্রয়োজন অনুযায়ী যুক্তিসংগত তথ্য চাওয়া হতে পারে।</p>
+          <p>যাচাই সফল হলে আমরা ম্যানুয়ালি অনুরোধটি প্রক্রিয়া করি এবং <strong>৭ কর্মদিবসের মধ্যে</strong> Firebase Authentication অ্যাকাউন্ট ও সংশ্লিষ্ট ক্লাউড ডেটা মুছে ফেলার লক্ষ্য রাখি। যাচাইয়ের জন্য অতিরিক্ত তথ্য প্রয়োজন হলে যাচাই সম্পন্ন না হওয়া পর্যন্ত সময় বাড়তে পারে।</p>
+          <p>অ্যাকাউন্ট মুছে ফেললেও আপনার Downloads ফোল্ডারে আগে থেকে এক্সপোর্ট করা PDF অথবা Android System Backup-এ আলাদাভাবে থাকা কপি স্বয়ংক্রিয়ভাবে মুছে যায় না। এসব ফাইল বা ডিভাইসের ব্যাকআপ আপনাকে আলাদাভাবে পরিচালনা করতে হতে পারে।</p>
+        </section>
 
-    <div class="footer">
-      © 2026 Tatisaki Labs. All rights reserved.<br>
-      Overtime Tracker BD (com.overtime.bd) • Designed for Bangladesh Labor Act 2006 RMG &amp; Factory Workers
-    </div>
-  </div>
+        <section>
+          <h2>৯. তথ্যের নিরাপত্তা</h2>
+          <p>তথ্য সুরক্ষায় আমরা যুক্তিসংগত প্রযুক্তিগত ও সাংগঠনিক ব্যবস্থা ব্যবহার করি। এর মধ্যে Firebase Authentication, অ্যাক্সেস নিয়ন্ত্রণ এবং অ্যাপের সত্যতা যাচাইয়ের ব্যবস্থা রয়েছে। তবে ইলেকট্রনিকভাবে তথ্য সংরক্ষণ বা আদান-প্রদানের কোনো পদ্ধতিই শতভাগ নিরাপদ নয়। আপনার Google অ্যাকাউন্ট ও ডিভাইস নিরাপদ রাখার দায়িত্ব আপনার।</p>
+        </section>
 
-  <!-- ===================== ENGLISH CONTENT ===================== -->
-  <div id="content-en" class="lang-content">
+        <section>
+          <h2>১০. শিশুদের গোপনীয়তা</h2>
+          <p>অ্যাপটি কাজের হাজিরা, ওভারটাইম ও সংশ্লিষ্ট আয়ের হিসাব রাখার প্রয়োজন রয়েছে—এমন ব্যক্তিদের জন্য তৈরি। এটি শিশুদের লক্ষ্য করে তৈরি নয়। আমরা জেনেশুনে শিশুদের ব্যক্তিগত তথ্য সংগ্রহ করি না। কোনো শিশু অ্যাপের মাধ্যমে ব্যক্তিগত তথ্য দিয়েছে বলে মনে হলে আমাদের সঙ্গে যোগাযোগ করুন, আমরা বিষয়টি পর্যালোচনা করব।</p>
+        </section>
 
-    <!-- NEW: Last Updated auto-injected by JS -->
-    <div class="last-updated-badge">
-      <span class="badge-label">📅 Last Updated:</span>
-      <span class="badge-date" id="lastUpdatedEn">—</span>
-    </div>
+        <section>
+          <h2>১১. এই গোপনীয়তা নীতির পরিবর্তন</h2>
+          <p>অ্যাপের ফিচার, সেবা বা আইনি প্রয়োজন পরিবর্তিত হলে আমরা এই নীতি হালনাগাদ করতে পারি। সংশোধিত নীতি এই পেজে প্রকাশ করা হবে এবং “সর্বশেষ হালনাগাদ” তারিখ পরিবর্তন করা হবে। অনুগ্রহ করে সময় সময় এই পেজ পর্যালোচনা করুন। প্রয়োজন হলে অ্যাপের মাধ্যমে নতুন করে সম্মতি নেওয়া হবে।</p>
+        </section>
 
-    <h2>1. Introduction and General Overview</h2>
-    <p>Overtime Tracker BD ("We", "our" or "the app") is created and operated by Tatisaki Labs. Package name: com.overtime.bd. We give the highest importance to users' privacy and the security of personal information. This Privacy Policy clearly explains what information is collected from the user during app use, how it is stored and used, and what rights and control the user has over their information.</p>
-    <p>You are requested to read this policy completely before using the app. By using the app, you consent to the terms described in this Privacy Policy.</p>
+        <section>
+          <h2>১২. যোগাযোগ</h2>
+          <p>গোপনীয়তা, তথ্য ব্যবহারের বিষয়ে প্রশ্ন বা অ্যাকাউন্ট মুছে ফেলার অনুরোধের জন্য যোগাযোগ করুন:</p>
+          <p><strong>Tatisaki Labs</strong><br>
+          অ্যাপ: Overtime Tracker BD<br>
+          ইমেইল: <a href="mailto:supporttatisakilabs@gmail.com">supporttatisakilabs@gmail.com</a><br>
+          Privacy Policy: <a href="https://mahmudappsofficial-072.github.io/overtime-tracker-privacy-policy/">https://mahmudappsofficial-072.github.io/overtime-tracker-privacy-policy/</a></p>
+        </section>
+      </article>
+    </main>
 
-    <h2>2. Types of Information Collected</h2>
-    <p>Only the information that the user directly enters for fully effective use of our app is collected:</p>
-
-    <h3>A. Profile and Identifying Information</h3>
-    <ul>
-      <li>Worker or employee name</li>
-      <li>Organization name</li>
-      <li>Designation and grade</li>
-      <li>Employee or card ID</li>
-      <li>If signing in with a Google account: name, email address, and profile picture</li>
-    </ul>
-
-    <h3>B. Financial and Salary Structure</h3>
-    <ul>
-      <li>Basic salary and gross salary</li>
-      <li>House rent, medical allowance, transport and food allowance</li>
-      <li>Hourly overtime rate</li>
-      <li>Daily rate of night bill and tiffin bill</li>
-      <li>Attendance bonus and approved absence limit</li>
-    </ul>
-
-    <h3>C. Work Time and Attendance Log</h3>
-    <ul>
-      <li>Daily duty date and month-year</li>
-      <li>Total overtime hours</li>
-      <li>Shift type (regular, day, night, holiday, weekly holiday, temporary leave, absent)</li>
-      <li>Whether night bill and tiffin bill have been received</li>
-      <li>Brief work comment or note</li>
-      <li>Calculation of total estimated monthly earned income</li>
-    </ul>
-
-    <h3>D. Piece-Rate Production Calculation</h3>
-    <ul>
-      <li>Name of work or parts (e.g., collar making, pocket joint, etc.)</li>
-      <li>Total number of pieces produced</li>
-      <li>Price or rate per piece</li>
-      <li>Work date and note</li>
-      <li>Brief work comment or note</li>
-    </ul>
-
-    <div class="note"><strong>Important information:</strong> The app does not access any precise geographic location (GPS Location), camera, contact list, photo gallery, or private files on the user's device. Even any advertising-related device identifier (Advertising ID) is not collected or tracked.</div>
-
-    <h2>3. Purpose of Using Information</h2>
-    <ul>
-      <li><strong>Record keeping for workers:</strong> To automatically calculate correct overtime wages and monthly salary in accordance with Bangladesh Labour Act 2006 (Section 108).</li>
-      <li><strong>Create digital pay slip:</strong> So that the user can see a complete calculation of their earnings at the end of the month and save the pay slip in PDF format in the Downloads folder.</li>
-      <li><strong>Cloud backup and restore:</strong> So that even if the phone is changed or lost, all previous overtime and salary records can be restored by logging in with a Google account.</li>
-      <li><strong>Daily reminders and notifications:</strong> To prevent forgetting to log overtime or duty hours, providing notifications via local alarms every day in the evening and at night.</li>
-      <li><strong>App security:</strong> To verify through Google Play Integrity and Firebase App Check whether the app is a modified or fake version.</li>
-    </ul>
-
-    <h2>4. Data Storage and Security</h2>
-    <p><strong>1. Local Storage (Local Device Storage):</strong> All user data is primarily stored in the device's internal Room database. Even without an internet connection, the app works seamlessly offline.</p>
-    <p><strong>2. Cloud Backup (Firebase Cloud Firestore):</strong> If the user enables cloud sync by "Sign in with Google" from the Profile screen, only then is their data transferred and stored in Google's trusted cloud server Firebase Firestore. Industry-standard HTTPS/TLS encryption is used for data transmission.</p>
-    <p><strong>3. Strict Security Policies:</strong> According to our Firestore database security rules, each user's data is locked by their own unique user ID. As a result, no other user can view or modify your data.</p>
-
-    <h2>5. Third-Party Services</h2>
-    <p>Our app uses the following official services of world-renowned Google and Firebase for smooth operation. Each service has its own privacy policy:</p>
-    <table>
-      <tr><th>Service Name</th><th>Reason for Use</th></tr>
-      <tr><td>Firebase Authentication &amp; Google Sign-In</td><td>Secure identity verification and account sign-in</td></tr>
-      <tr><td>Google Cloud Firestore</td><td>Cloud backup storage of overtime and salary</td></tr>
-      <tr><td>Firebase Cloud Messaging (FCM)</td><td>App updates and important notifications</td></tr>
-      <tr><td>Firebase App Check &amp; Google Play Integrity</td><td>Device verification for app security and fraud prevention</td></tr>
-    </table>
-    <p>* Our app does not include any advertising network (such as AdMob, Facebook Audience Network) or tracking analytics tools.</p>
-
-    <h2>6. Data Sharing and Disclosure</h2>
-    <p><strong>We do not sell any of your data:</strong> Under no circumstances does Overtime Tracker BD sell, rent, or exchange your personal or financial information to any advertiser, commercial institution, or any other third party.</p>
-    <p><strong>Except for legal obligations:</strong> User's personal data is not provided to anyone without a lawful obligation of any court or law enforcement agency in force in the country.</p>
-
-    <h2>7. Account and Data Deletion</h2>
-    <p>In accordance with Google Play's user protection policy, the user has the full right to delete their entire account and stored data:</p>
-
-    <h3>A. Immediate Deletion from Inside the App:</h3>
-    <p>By tapping the (Settings) icon located at the top of the app's (Profile) screen and pressing the "Delete All (Delete all data)" button, you can immediately permanently delete all overtime records, piece-rate calculations, and profile data from your device and Cloud Firestore.</p>
-
-    <h3>B. Rule for Deleting Only Local Data (Sign Out):</h3>
-    <p>If you want to delete all calculations only from the mobile phone used while keeping the cloud backup intact, then "Sign Out" from the Profile screen. As soon as you sign out, the app's code completely clears the device's local database.</p>
-
-    <h3>C. Dedicated Deletion Web Page and Email Request:</h3>
-    <p>Even if your phone is damaged or uninstalled, you can make a request by going to our official account deletion page:</p>
-    <p><a class="action-btn" href="https://mahmudappsofficial-072.github.io/overtime-tracker-bd-account-deletion/" target="_blank" rel="noopener">Account Delete Page</a></p>
-    <p><strong>Email support:</strong> <a class="action-link" href="mailto:supporttatisakilabs@gmail.com">supporttatisakilabs@gmail.com</a></p>
-
-    <p><strong>Timeframe and Procedure (Timeframe):</strong> After verifying the request, within a maximum of 7 Working Days, the user's profile information, salary settings, overtime and shift logs, piece-rate records, and Google Sign-In user ID are completely deleted permanently and irreversibly from Cloud Firestore and the server.</p>
-
-    <h2>8. Children's Privacy</h2>
-    <p>Our app is not intended for children under 18 years of age. The app is mainly made for adult workers and employees in the garment and manufacturing sector. We do not knowingly collect any information from children under 18 years of age. If any parent learns that their minor child has mistakenly provided information in the app, please contact us, and we will delete it immediately.</p>
-
-    <h2>9. Policy Changes</h2>
-    <p>We may update or refine our Privacy Policy from time to time. If any significant change is made to the policy, it will be notified inside the app or through notification, and the "Last Updated" date on this web page will be changed.</p>
-
-    <h2>10. Contact and Support</h2>
-    <p>For any question, complaint, or suggestion regarding this Privacy Policy or your stored data, you can freely contact us:</p>
-    <p class="contact-line"><strong>App name:</strong> Overtime Tracker BD</p>
-    <p class="contact-line"><strong>Developer:</strong> Tatisaki Labs</p>
-    <p class="contact-line"><strong>Official support email:</strong> <a class="action-link" href="mailto:supporttatisakilabs@gmail.com">supporttatisakilabs@gmail.com</a></p>
-    <p class="contact-line"><strong>WhatsApp support:</strong> <a class="action-btn whatsapp" href="https://wa.me/8801988697470" target="_blank" rel="noopener">WhatsApp Support</a></p>
-    <p class="contact-line"><strong>Package ID:</strong> com.overtime.bd</p>
-
-    <div class="footer">
-      © 2026 Tatisaki Labs. All rights reserved.<br>
-      Overtime Tracker BD (com.overtime.bd) • Designed for Bangladesh Labor Act 2006 RMG &amp; Factory Workers
-    </div>
+    <footer class="footer">
+      <span id="footer-text">© 2026 Tatisaki Labs. All rights reserved.</span>
+    </footer>
   </div>
 
-</div>
-
-<script>
-  /* ============================================================
-     🔧 EDITABLE: LAST UPDATED DATE
-     ------------------------------------------------------------
-     Whenever you update the Privacy Policy content, just change
-     the date below in "YYYY-MM-DD" format.
-     The badge will auto-format for Bangla and English pages.
-     ============================================================ */
-  const LAST_UPDATED = "2026-10-25"; // <-- Change this date only when you edit the policy
-
-  /* -------- Helper: convert English digits → Bangla digits -------- */
-  function toBnDigits(num) {
-    const bnDigits = ['০','১','২','৩','৪','৫','৬','৭','৮','৯'];
-    return String(num).replace(/\d/g, d => bnDigits[d]);
-  }
-
-  /* -------- Helper: format date per language -------- */
-  function formatDate(dateStr, lang) {
-    const d = new Date(dateStr + "T00:00:00");
-    if (isNaN(d.getTime())) return dateStr; // fallback if invalid
-
-    if (lang === 'bn') {
-      const monthsBn = ["জানুয়ারি","ফেব্রুয়ারি","মার্চ","এপ্রিল","মে","জুন","জুলাই","আগস্ট","সেপ্টেম্বর","অক্টোবর","নভেম্বর","ডিসেম্বর"];
-      const day   = toBnDigits(d.getDate());
-      const month = monthsBn[d.getMonth()];
-      const year  = toBnDigits(d.getFullYear());
-      return `${day} ${month}, ${year}`;
-    } else {
-      const monthsEn = ["January","February","March","April","May","June","July","August","September","October","November","December"];
-      return `${monthsEn[d.getMonth()]} ${d.getDate()}, ${d.getFullYear()}`;
+  <script>
+    function setLanguage(language) {
+      const isBangla = language === 'bn';
+      document.getElementById('policy-bn').hidden = !isBangla;
+      document.getElementById('policy-en').hidden = isBangla;
+      document.getElementById('bn-btn').setAttribute('aria-pressed', String(isBangla));
+      document.getElementById('en-btn').setAttribute('aria-pressed', String(!isBangla));
+      document.documentElement.lang = isBangla ? 'bn' : 'en';
+      document.getElementById('page-title').textContent = isBangla ? 'গোপনীয়তা নীতি' : 'Privacy Policy';
+      document.getElementById('page-subtitle').textContent = 'Overtime Tracker BD';
+      document.getElementById('page-meta').textContent = isBangla
+        ? 'সর্বশেষ হালনাগাদ: ১ নবেম্বর, ২০২৬'
+        : 'Last updated: November 1, 2026';
+      document.getElementById('footer-text').textContent = isBangla
+        ? '© ২০২৬ Tatisaki Labs. সর্বস্বত্ব সংরক্ষিত।'
+        : '© 2026 Tatisaki Labs. All rights reserved.';
     }
-  }
-
-  /* -------- Inject the date into both badges -------- */
-  function applyLastUpdated() {
-    const bnEl = document.getElementById('lastUpdatedBn');
-    const enEl = document.getElementById('lastUpdatedEn');
-    if (bnEl) bnEl.textContent = formatDate(LAST_UPDATED, 'bn');
-    if (enEl) enEl.textContent = formatDate(LAST_UPDATED, 'en');
-  }
-
-  /* -------- Language switch -------- */
-  function switchLang(lang) {
-    const bn = document.getElementById('content-bn');
-    const en = document.getElementById('content-en');
-    const btnBn = document.getElementById('btnBn');
-    const btnEn = document.getElementById('btnEn');
-    const title = document.getElementById('pageTitle');
-
-    if (lang === 'bn') {
-      bn.classList.add('active');
-      en.classList.remove('active');
-      btnBn.classList.add('active');
-      btnEn.classList.remove('active');
-      title.textContent = 'গোপনীয়তা নীতিমালা';
-      document.documentElement.lang = 'bn';
-      document.title = 'গোপনীয়তা নীতিমালা - Overtime Tracker BD';
-    } else {
-      en.classList.add('active');
-      bn.classList.remove('active');
-      btnEn.classList.add('active');
-      btnBn.classList.remove('active');
-      title.textContent = 'Privacy Policy';
-      document.documentElement.lang = 'en';
-      document.title = 'Privacy Policy - Overtime Tracker BD';
-    }
-  }
-
-  /* -------- Init on page load -------- */
-  document.addEventListener('DOMContentLoaded', applyLastUpdated);
-</script>
-
+    setLanguage('en');
+  </script>
 </body>
-</html>
+ </html>
