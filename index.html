@@ -80,7 +80,7 @@
       <p class="eyebrow">Tatisaki Labs</p>
       <h1 id="page-title">Privacy Policy</h1>
       <p class="subtitle" id="page-subtitle">Overtime Tracker BD</p>
-      <p class="meta" id="page-meta">Last updated: November 26, 2026</p>
+      <p class="meta" id="page-meta">Last updated: December 13, 2026</p>
     </header>
 
     <nav class="language-bar" aria-label="Language selection">
@@ -101,9 +101,14 @@
             <li><strong>Salary and attendance information:</strong> basic or gross salary, allowances, overtime rate, attendance and absence information, shift, overtime hours, monthly overtime target, attendance-bonus and festival-bonus settings, night or tiffin bill details, and related notes.</li>
             <li><strong>Piece-rate information:</strong> work or item name, quantity produced, rate, date, notes, and calculated piece-rate amounts.</li>
             <li><strong>Other calculation records:</strong> advance payments, Apon Bazar deductions, calculated earnings, deductions, totals, and saved or deleted records kept in the App’s record or trash features.</li>
+            <li><strong>Personal expense and savings records:</strong> if you use the personal expense feature, the App may process the expense category (such as home remittance, house rent, food/mess, savings, or other), date, month, amount, notes, and record creation or update timestamps that you enter.</li>
+            <li><strong>Leave information:</strong> leave category recorded with an attendance or overtime record, which may include casual leave, sick leave, earned leave, or maternity leave.</li>
+            <li><strong>Maternity benefit calculator inputs:</strong> if you use this calculator, the App processes the expected delivery date, total wages for the preceding three months, actual days worked during that period, and your selected response about whether the six-month service condition is met. These are calculator inputs; the reviewed implementation does not save them as regular Room records or synchronize them to Cloud Firestore.</li>
+            <li><strong>Privacy lock and recovery settings:</strong> if you enable the optional privacy-lock or stealth-cover features, the App stores the selected cover type, privacy and notification display preferences, selected recovery-question type, and any custom recovery-question text. The secret unlock code and recovery answer are stored as hashes, not as readable values.</li>
+            <li><strong>Stealth-cover demonstration entries:</strong> if you use the optional decoy ledger cover, its entry title, amount, and creation time may be stored locally to display that cover. These are separate from your actual personal expense records and are not synchronized to Cloud Firestore.</li>
             <li><strong>App preferences and consent records:</strong> language or other saved preferences, Privacy Policy acceptance status, acceptance time, policy version, app version recorded in consent audit logs, and related consent audit information.</li>
             <li><strong>Notification information:</strong> Firebase Cloud Messaging may generate and process an app-specific registration token to support push notification delivery.</li>
-            <li><strong>App integrity, update-check, and technical diagnostics:</strong> When you connect to the internet and use Firebase Authentication, Cloud Firestore, Firebase App Check, Google Play Integrity, or in-app update checks, Google/Firebase services may automatically process technical connection data (such as IP address, network availability status, app version, device/OS metadata, integrity attestation signals, and service diagnostics) to deliver, secure, and verify the App.</li>
+            <li><strong>App integrity, update-check, and technical diagnostics:</strong> When you connect to the internet and use Firebase Authentication, Cloud Firestore, Firebase App Check, Google Play Integrity, or in-app update checks, Google/Firebase services may automatically process technical connection data (such as IP address, network availability status, app version, device/OS metadata, integrity attestation signals, the last successful cloud synchronization time, and service diagnostics) to deliver, secure, and verify the App.</li>
             <li><strong>Advertising-related information:</strong> When Google Mobile Ads SDK (AdMob) is used to request and display ads, Google may automatically collect or share certain information, which may include the device’s IP address (which may be used to estimate general location), ad and app interactions (such as app launches, taps, and ad views), diagnostic information about app or SDK performance, and device or account identifiers (such as the Android Advertising ID, App Set ID, and, where applicable, other identifiers). The exact information processed may depend on device settings, SDK configuration, and the advertising features used.</li>
             <li><strong>Support and communication information (WhatsApp &amp; Email):</strong> The App does not automatically collect your phone number or contacts. However, if you voluntarily use the in-app “Get Direct WhatsApp Support” option or email us for help, we may receive your phone number, WhatsApp profile name/photo, email address, and the messages or details you choose to share solely to respond to your support request.</li>
           </ul>
@@ -116,6 +121,8 @@
           <ul>
             <li>recording attendance, overtime, and piece-rate work;</li>
             <li>calculating salary, overtime earnings, attendance bonuses, and deductions;</li>
+            <li>recording and summarizing personal expenses, remittances, and savings entered through the personal expense feature;</li>
+            <li>calculating an estimated maternity benefit when you choose to use the maternity benefit calculator;</li>
             <li>displaying monthly summaries and generating digital pay slips;</li>
             <li>synchronizing your records across supported devices when you sign in and cloud synchronization is available;</li>
             <li>delivering relevant app notifications and service announcements;</li>
@@ -128,6 +135,8 @@
         <section>
           <h2>3. Local Storage and Cloud Synchronization</h2>
           <p>The App uses a local Room database on your device to store app records and preferences. This allows supported features to work locally, including when an internet connection is unavailable. The App also stores privacy and security settings locally; secret unlock codes and recovery answers are stored in hashed form and are not synced to Firebase.</p>
+          <p>Personal expense records are stored in the App’s local database and, when you sign in and cloud synchronization is available, are synchronized to the <code>personal_expenses</code> collection in Cloud Firestore. Leave categories are part of the related attendance or overtime records and may be synchronized with those records. The maternity benefit calculator inputs described above are used by the calculator and, in the reviewed implementation, are not saved as regular Room records or synchronized to Cloud Firestore.</p>
+          <p>Privacy-lock and recovery settings, including any custom recovery-question text, and decoy ledger entries are stored locally in the App’s private preferences and are not synchronized to Firebase. The secret unlock code and recovery answer are stored as hashes. Decoy ledger entries are separate from actual personal expense records.</p>
           <p>When you sign in with Google, the App uses Firebase services to authenticate your account and synchronize supported records with Cloud Firestore. Cloud synchronization requires an internet connection. Changes made while offline are queued locally on your device and synchronized automatically once an active internet connection is restored. Data that has not successfully synchronized may remain only on your device.</p>
           <div class="note"><strong>Important:</strong> Local storage and Firebase cloud synchronization are separate. Please ensure you have an active internet connection so cloud synchronization can complete before changing devices, clearing app data, or signing out.</div>
           <p><strong>Signing out:</strong> Signing out requires an active internet connection so the App can verify and synchronize your latest records with your Firebase cloud account before clearing the App’s local database from the current device. Signing out offline is blocked to protect unsynchronized local records from loss. Signing out clears local device data only and does not delete records stored in your Firebase cloud account.</p>
@@ -169,7 +178,7 @@
             <li>comply with applicable law, legal process, or a valid request from a competent authority; or</li>
             <li>investigate suspected fraud, misuse, or security incidents.</li>
           </ul>
-          <p>Your work and salary records are intended for your personal use within the App. They are not intentionally provided to AdMob for advertising personalization. Do not share your Google account or device access with anyone you do not trust.</p>
+          <p>Your work, salary, personal expense, remittance, and savings records are intended for your personal use within the App. They are not intentionally provided to AdMob for advertising personalization. Do not share your Google account or device access with anyone you do not trust.</p>
         </section>
 
         <section>
@@ -222,9 +231,14 @@
             <li><strong>বেতন ও হাজিরার তথ্য:</strong> মূল বা মোট বেতন, ভাতা, ওভারটাইমের হার, হাজিরা ও অনুপস্থিতির তথ্য, শিফট, ওভারটাইমের ঘণ্টা, মাসিক ওভারটাইমের লক্ষ্যমাত্রা, হাজিরা ও উৎসব বোনাসের সেটিংস, নাইট বা টিফিন বিলের তথ্য এবং সংশ্লিষ্ট নোট।</li>
             <li><strong>পিস রেটের তথ্য:</strong> কাজ বা আইটেমের নাম, উৎপাদিত পিসের সংখ্যা, প্রতি পিসের হার, তারিখ, নোট এবং হিসাব করা পিস রেটের অর্থ।</li>
             <li><strong>অন্যান্য হিসাবের রেকর্ড:</strong> অগ্রিম টাকা, আপন বাজার কর্তন, হিসাব করা আয়, কর্তন, মোট পরিমাণ এবং অ্যাপের রেকর্ড বা ট্র্যাশ ফিচারে রাখা সংরক্ষিত/মুছে ফেলা রেকর্ড।</li>
+            <li><strong>ব্যক্তিগত খরচ ও সঞ্চয়ের রেকর্ড:</strong> ব্যক্তিগত খরচের ফিচার ব্যবহার করলে আপনার দেওয়া খরচের ক্যাটাগরি (যেমন পরিবারের জন্য টাকা পাঠানো/রেমিট্যান্স, বাড়িভাড়া, খাবার/মেস, সঞ্চয় বা অন্যান্য), তারিখ, মাস, টাকার পরিমাণ, নোট এবং রেকর্ড তৈরির বা পরিবর্তনের সময়সংক্রান্ত তথ্য প্রক্রিয়া করা হতে পারে।</li>
+            <li><strong>ছুটির তথ্য:</strong> হাজিরা বা ওভারটাইম রেকর্ডের সঙ্গে সংরক্ষিত ছুটির ধরন; যেমন নৈমিত্তিক ছুটি (Casual Leave), অসুস্থতাজনিত ছুটি (Sick Leave), অর্জিত ছুটি (Earned Leave) বা মাতৃত্বকালীন ছুটি (Maternity Leave)।</li>
+            <li><strong>মাতৃত্বকালীন সুবিধা ক্যালকুলেটরের ইনপুট:</strong> এই ক্যালকুলেটর ব্যবহার করলে সম্ভাব্য সন্তান প্রসবের তারিখ, আগের তিন মাসের মোট বেতন, ওই সময়ে প্রকৃত কর্মদিবসের সংখ্যা এবং ছয় মাসের চাকরির শর্ত পূরণ হয়েছে কি না—আপনার নির্বাচিত উত্তর—অ্যাপের মধ্যে প্রক্রিয়া করা হয়। এগুলো ক্যালকুলেটরের ইনপুট; পর্যালোচিত বাস্তবায়নে এগুলো নিয়মিত Room রেকর্ড হিসেবে সংরক্ষণ বা Cloud Firestore-এ সিঙ্ক করা হয় না।</li>
+            <li><strong>প্রাইভেসি লক ও রিকভারি সেটিংস:</strong> ঐচ্ছিক Privacy Lock বা Stealth Cover ফিচার চালু করলে নির্বাচিত কভার-ধরন, প্রাইভেসি ও নোটিফিকেশন প্রদর্শনের পছন্দ, নির্বাচিত রিকভারি প্রশ্নের ধরন এবং আপনার লেখা Custom Recovery Question সংরক্ষণ করা হয়। গোপন আনলক কোড ও রিকভারি উত্তর সরাসরি পাঠযোগ্য অবস্থায় নয়, Hash আকারে সংরক্ষণ করা হয়।</li>
+            <li><strong>Stealth Cover-এর ডেমো এন্ট্রি:</strong> ঐচ্ছিক Decoy Ledger Cover ব্যবহার করলে কভারটি দেখানোর জন্য এন্ট্রির শিরোনাম, টাকার পরিমাণ এবং তৈরির সময় ফোনে সংরক্ষণ করা হতে পারে। এগুলো আপনার প্রকৃত ব্যক্তিগত খরচের রেকর্ড থেকে আলাদা এবং Cloud Firestore-এ সিঙ্ক করা হয় না।</li>
             <li><strong>অ্যাপের পছন্দ ও সম্মতির তথ্য:</strong> ভাষা বা অন্যান্য সংরক্ষিত পছন্দ, Privacy Policy গ্রহণের অবস্থা, গ্রহণের সময়, নীতিমালার সংস্করণ, সম্মতির রেকর্ডে সংরক্ষিত অ্যাপের ভার্সন এবং সংশ্লিষ্ট সম্মতির তথ্য।</li>
             <li><strong>নোটিফিকেশনের তথ্য:</strong> পুশ নোটিফিকেশন পাঠানোর সুবিধার জন্য Firebase Cloud Messaging অ্যাপ-নির্দিষ্ট রেজিস্ট্রেশন টোকেন তৈরি ও প্রক্রিয়া করতে পারে।</li>
-            <li><strong>অ্যাপের সত্যতা যাচাই, আপডেট-চেক ও কারিগরি ডায়াগনস্টিক তথ্য:</strong> ইন্টারনেটে সংযুক্ত থাকা অবস্থায় Firebase Authentication, Cloud Firestore, Firebase App Check, Google Play Integrity অথবা ইন-অ্যাপ আপডেট চেক ফিচার ব্যবহার করলে Google/Firebase সেবা স্বয়ংক্রিয়ভাবে কিছু কারিগরি সংযোগ-সংক্রান্ত তথ্য (যেমন IP address, নেটওয়ার্ক সংযোগের অবস্থা, অ্যাপের ভার্সন, ডিভাইস/OS সংক্রান্ত মেটাডেটা, ইন্টিগ্রিটি যাচাইয়ের সংকেত ও সার্ভিস ডায়াগনস্টিক) প্রক্রিয়া করতে পারে।</li>
+            <li><strong>অ্যাপের সত্যতা যাচাই, আপডেট-চেক ও কারিগরি ডায়াগনস্টিক তথ্য:</strong> ইন্টারনেটে সংযুক্ত থাকা অবস্থায় Firebase Authentication, Cloud Firestore, Firebase App Check, Google Play Integrity অথবা ইন-অ্যাপ আপডেট চেক ফিচার ব্যবহার করলে Google/Firebase সেবা স্বয়ংক্রিয়ভাবে কিছু কারিগরি সংযোগ-সংক্রান্ত তথ্য (যেমন IP address, নেটওয়ার্ক সংযোগের অবস্থা, অ্যাপের ভার্সন, ডিভাইস/OS সংক্রান্ত মেটাডেটা, ইন্টিগ্রিটি যাচাইয়ের সংকেত, সর্বশেষ সফল Cloud Sync-এর সময় এবং সার্ভিস ডায়াগনস্টিক) প্রক্রিয়া করতে পারে।</li>
             <li><strong>বিজ্ঞাপন-সম্পর্কিত তথ্য:</strong> Google Mobile Ads SDK (AdMob) দিয়ে বিজ্ঞাপন চাওয়া ও প্রদর্শনের সময় Google স্বয়ংক্রিয়ভাবে কিছু তথ্য সংগ্রহ বা শেয়ার করতে পারে। এর মধ্যে ডিভাইসের IP address (যা থেকে সাধারণ অবস্থান অনুমান করা হতে পারে), অ্যাপ ও বিজ্ঞাপনের সঙ্গে ইন্টারঅ্যাকশন (যেমন অ্যাপ চালু করা, ট্যাপ এবং বিজ্ঞাপন দেখা), অ্যাপ বা SDK-এর কার্যকারিতা-সংক্রান্ত ডায়াগনস্টিক তথ্য এবং ডিভাইস বা অ্যাকাউন্ট শনাক্তকারী (যেমন Android Advertising ID, App Set ID এবং প্রযোজ্য ক্ষেত্রে অন্যান্য শনাক্তকারী) থাকতে পারে। ঠিক কোন তথ্য প্রক্রিয়া হবে তা ডিভাইসের সেটিংস, SDK কনফিগারেশন এবং ব্যবহৃত বিজ্ঞাপন-ফিচারের ওপর নির্ভর করতে পারে।</li>
             <li><strong>সাপোর্ট ও যোগাযোগের তথ্য (WhatsApp ও ইমেইল):</strong> অ্যাপ স্বয়ংক্রিয়ভাবে আপনার ফোন নম্বর বা কন্টাক্ট লিস্ট সংগ্রহ করে না। তবে আপনি স্বেচ্ছায় অ্যাপের ভেতরের “হোয়াটসঅ্যাপে সরাসরি সাহায্য নিন” বাটন বা ইমেইল ব্যবহার করে যোগাযোগ করলে, কেবল আপনার সমস্যার সমাধান ও সহায়তা দেওয়ার উদ্দেশ্যে আমরা আপনার ফোন নম্বর, WhatsApp প্রোফাইল নাম/ছবি, ইমেইল ঠিকানা এবং আপনার পাঠানো বার্তা বা তথ্য পেতে পারি।</li>
           </ul>
@@ -237,6 +251,8 @@
           <ul>
             <li>হাজিরা, ওভারটাইম ও পিস রেটের কাজের হিসাব রাখা;</li>
             <li>বেতন, ওভারটাইমের আয়, হাজিরা বোনাস ও কর্তন হিসাব করা;</li>
+            <li>ব্যক্তিগত খরচের ফিচারে দেওয়া খরচ, রেমিট্যান্স ও সঞ্চয়ের হিসাব রাখা এবং সারসংক্ষেপ দেখানো;</li>
+            <li>আপনি ব্যবহার করলে মাতৃত্বকালীন সুবিধার আনুমানিক হিসাব করা;</li>
             <li>মাসিক সারসংক্ষেপ দেখানো এবং ডিজিটাল পে-স্লিপ তৈরি করা;</li>
             <li>আপনি সাইন ইন করলে এবং ক্লাউড সিঙ্ক সুবিধা চালু থাকলে সমর্থিত ডেটা বিভিন্ন ডিভাইসে সিঙ্ক করা;</li>
             <li>প্রাসঙ্গিক অ্যাপ নোটিফিকেশন ও গুরুত্বপূর্ণ ঘোষণা পাঠানো;</li>
@@ -249,6 +265,8 @@
         <section>
           <h2>৩. ফোনে ডেটা সংরক্ষণ ও ক্লাউড সিঙ্ক</h2>
           <p>অ্যাপ আপনার ডিভাইসে Room Database ব্যবহার করে অ্যাপের রেকর্ড ও পছন্দের সেটিংস সংরক্ষণ করে। ফলে ইন্টারনেট সংযোগ না থাকলেও সমর্থিত কিছু ফিচার ফোনে ব্যবহার করা যায়। অ্যাপের গোপনীয়তা ও নিরাপত্তা-সংক্রান্ত কিছু সেটিংসও ফোনে সংরক্ষিত থাকে; গোপন আনলক কোড ও রিকভারি উত্তর হ্যাশ আকারে রাখা হয় এবং Firebase-এ সিঙ্ক করা হয় না।</p>
+          <p>ব্যক্তিগত খরচের রেকর্ড অ্যাপের লোকাল ডেটাবেসে সংরক্ষিত হয় এবং আপনি সাইন ইন করা থাকলে ও ক্লাউড সিঙ্ক সুবিধা চালু থাকলে Cloud Firestore-এর <code>personal_expenses</code> Collection-এ সিঙ্ক হয়। ছুটির ধরন সংশ্লিষ্ট হাজিরা বা ওভারটাইম রেকর্ডের অংশ এবং ওই রেকর্ডের সঙ্গে সিঙ্ক হতে পারে। উপরে বর্ণিত মাতৃত্বকালীন সুবিধা ক্যালকুলেটরের ইনপুট ক্যালকুলেশনের জন্য ব্যবহৃত হয়; পর্যালোচিত বাস্তবায়নে এগুলো নিয়মিত Room রেকর্ড হিসেবে সংরক্ষণ বা Cloud Firestore-এ সিঙ্ক করা হয় না।</p>
+          <p>Privacy Lock ও Recovery Settings—Custom Recovery Question-এর লেখাসহ—এবং Decoy Ledger-এর এন্ট্রি অ্যাপের নিজস্ব লোকাল Preferences-এ সংরক্ষিত থাকে এবং Firebase-এ সিঙ্ক করা হয় না। গোপন আনলক কোড ও রিকভারি উত্তর Hash আকারে সংরক্ষিত হয়। Decoy Ledger-এর এন্ট্রি প্রকৃত ব্যক্তিগত খরচের রেকর্ড থেকে আলাদা।</p>
           <p>Google দিয়ে সাইন ইন করলে অ্যাপ অ্যাকাউন্ট যাচাই এবং সমর্থিত রেকর্ড Cloud Firestore-এ সিঙ্ক করার জন্য Firebase ব্যবহার করে। ক্লাউড সিঙ্কের জন্য ইন্টারনেট প্রয়োজন। অফলাইনে থাকা অবস্থায় করা পরিবর্তনগুলো ফোনে সাময়িকভাবে কিউ হয়ে থাকে এবং সক্রিয় ইন্টারনেট সংযোগ ফিরলে স্বয়ংক্রিয়ভাবে সিঙ্ক হয়। যে ডেটা সফলভাবে সিঙ্ক হয়নি, তা শুধু আপনার ফোনে থাকতে পারে।</p>
           <div class="note"><strong>গুরুত্বপূর্ণ:</strong> ফোনের লোকাল স্টোরেজ ও Firebase ক্লাউড সিঙ্ক আলাদা ব্যবস্থা। ফোন পরিবর্তন, অ্যাপের ডেটা ক্লিয়ার বা সাইন আউট করার আগে সক্রিয় ইন্টারনেট সংযোগ রেখে সর্বশেষ রেকর্ড সিঙ্ক সম্পন্ন হয়েছে কি না নিশ্চিত করুন।</div>
           <p><strong>সাইন আউট:</strong> সাইন আউট করার জন্য সক্রিয় ইন্টারনেট সংযোগ থাকা বাধ্যতামূলক, যাতে বর্তমান ডিভাইসের লোকাল ডেটাবেস মুছে ফেলার আগে আপনার সর্বশেষ রেকর্ড Firebase ক্লাউড অ্যাকাউন্টে সিঙ্ক ও যাচাই করা যায়। সিঙ্ক না হওয়া লোকাল রেকর্ড হারানো রোধে অফলাইন অবস্থায় সাইন আউট করা বন্ধ রাখা হয়েছে। সাইন আউট করলে কেবল বর্তমান ডিভাইসের লোকাল ডেটা মুছে যায়, Firebase ক্লাউড অ্যাকাউন্টে থাকা রেকর্ড মুছে যায় না।</p>
@@ -290,7 +308,7 @@
             <li>প্রযোজ্য আইন, আইনি প্রক্রিয়া বা উপযুক্ত কর্তৃপক্ষের বৈধ অনুরোধ পালন;</li>
             <li>প্রতারণা, অপব্যবহার বা নিরাপত্তাজনিত ঘটনা তদন্ত।</li>
           </ul>
-          <p>আপনার কাজ ও বেতনের রেকর্ড অ্যাপের মধ্যে আপনার ব্যক্তিগত ব্যবহারের জন্য। বিজ্ঞাপন ব্যক্তিগতকরণের জন্য এসব রেকর্ড ইচ্ছাকৃতভাবে AdMob-কে দেওয়া হয় না। যাকে বিশ্বাস করেন না, তার সঙ্গে Google অ্যাকাউন্ট বা ফোনের প্রবেশাধিকার শেয়ার করবেন না।</p>
+          <p>আপনার কাজ, বেতন, ব্যক্তিগত খরচ, রেমিট্যান্স ও সঞ্চয়ের রেকর্ড অ্যাপের মধ্যে আপনার ব্যক্তিগত ব্যবহারের জন্য। বিজ্ঞাপন ব্যক্তিগতকরণের জন্য এসব রেকর্ড ইচ্ছাকৃতভাবে AdMob-কে দেওয়া হয় না। যাকে বিশ্বাস করেন না, তার সঙ্গে Google অ্যাকাউন্ট বা ফোনের প্রবেশাধিকার শেয়ার করবেন না।</p>
         </section>
 
         <section>
@@ -348,8 +366,8 @@
       document.getElementById('page-title').textContent = isBangla ? 'গোপনীয়তা নীতি' : 'Privacy Policy';
       document.getElementById('page-subtitle').textContent = 'Overtime Tracker BD';
       document.getElementById('page-meta').textContent = isBangla
-        ? 'সর্বশেষ হালনাগাদ: 7 ডিসেম্বর, ২০২৬'
-        : 'Last updated: December 7, 2026';
+        ? 'সর্বশেষ হালনাগাদ: ১৩ ডিসেম্বর, ২০২৬'
+        : 'Last updated: December 13, 2026';
       document.getElementById('footer-text').textContent = isBangla
         ? '© ২০২৬ Tatisaki Labs. সর্বস্বত্ব সংরক্ষিত।'
         : '© 2026 Tatisaki Labs. All rights reserved.';
